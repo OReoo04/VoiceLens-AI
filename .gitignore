@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.pnpm-store/
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+.vercel/
+*.pem
+*.key
+*.p12
+*.pfx
+VoiceLens-反馈明细.csv
+VoiceLens-分析报告.md
